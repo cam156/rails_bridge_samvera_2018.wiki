@@ -1,9 +1,12 @@
 # Course Overview
-## http://docs.railsbridge.org/testing-rails-applications/
-## http://docs.railsbridge.org/testing-rails-applications/what_are_tests
-## http://docs.railsbridge.org/testing-rails-applications/testing_frameworks
-## 10 Minute Break
-## Types of Tests http://docs.railsbridge.org/testing-rails-applications/types_of_tests
+## House Keeping
+  1. https://www.recurse.com/manual#sec-environment
+  1. We only have 3 hours so take breaks as you need them, but we will take one break in the middle
+## The course 
+### Opening http://docs.railsbridge.org/testing-rails-applications/
+### What Are Tests http://docs.railsbridge.org/testing-rails-applications/what_are_tests
+### Frame works http://docs.railsbridge.org/testing-rails-applications/testing_frameworks
+### Types of Tests http://docs.railsbridge.org/testing-rails-applications/types_of_tests
 1. checkout master `git checkout master`
 1. Follow instructions for Step 1 & Step 2 & Step 3 (your tests should pass)
 1. checkout model_tests 
@@ -53,8 +56,7 @@
    1. Allows us to test an entire path in a feature test
 1. write an integration test
 1. Go over Integration Test with class
-## 10 Minute Break
-## http://docs.railsbridge.org/testing-rails-applications/final_challenge
+### Final Challange http://docs.railsbridge.org/testing-rails-applications/final_challenge
 1. clone the repo
    ```
    cd ..
