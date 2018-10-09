@@ -64,3 +64,8 @@
    cd railsbridge-testfest
    ```
 1. run rspec and start fixing the tests
+
+1. final solution
+   ```
+   https://github.com/cam156/railsbridge-testfest/commits/fixes
+   ```
